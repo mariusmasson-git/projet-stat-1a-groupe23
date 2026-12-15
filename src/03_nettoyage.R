@@ -14,3 +14,9 @@ library(stringr);
 
 loto <- loto |> 
   mutate(jour_de_tirage = stringr::str_trim(jour_de_tirage));
+
+loto <- loto |>
+  select(-c(30:42, 4, 48:50));
+
+loto <- loto |>
+  select(-c(29:33));
